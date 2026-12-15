@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Checkout | Wisdom Collections
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="site-header">
+   <a class="brand" href="index.html">
+    WISDOM
+    <span>
+     COLLECTIONS
+    </span>
+   </a>
+   <button class="menu-toggle" onclick="toggleMenu()">
+    ☰
+   </button>
+   <nav id="mainNav">
+    <a href="index.html">
+     Home
+    </a>
+    <a href="shop.html">
+     Shop
+    </a>
+    <a href="categories.html">
+     Categories
+    </a>
+    <a href="about.html">
+     About
+    </a>
+    <a href="contact.html">
+     Contact
+    </a>
+    <a class="cart-link" href="cart.html">
+     Cart (
+     <span class="cart-count">
+      0
+     </span>
+     )
+    </a>
+    <a href="https://wa.me/2349167053499" target="_blank">
+     WhatsApp
+    </a>
+   </nav>
+  </header>
+  <main class="section page-main">
+   <p class="eyebrow">
+    ALMOST THERE
+   </p>
+   <h1 class="page-title">
+    Checkout
+   </h1>
+   <div class="checkout-layout">
+    <form class="form-card" id="checkoutForm">
+     <h2>
+      Delivery details
+     </h2>
+     <label>
+      Full name
+      <input name="name" placeholder="Your full name" required=""/>
+     </label>
+     <label>
+      Phone number
+      <input name="phone" placeholder="080..." required="" type="tel"/>
+     </label>
+     <label>
+      Email address
+      <input name="email" placeholder="you@example.com" type="email"/>
+     </label>
+     <label>
+      Delivery address
+      <textarea name="address" placeholder="Street, area, city" required="" rows="4"></textarea>
+     </label>
+     <button class="btn" type="submit">
+      Send order on WhatsApp
+     </button>
+     <p class="tiny muted">
+      Your order details will be sent to Wisdom Collections on WhatsApp. Payment is arranged with the seller.
+     </p>
+    </form>
+    <aside class="summary-card" id="checkoutSummary">
+    </aside>
+   </div>
+  </main>
+  <footer>
+   <a class="brand" href="index.html">
+    WISDOM
+    <span>
+     COLLECTIONS
+    </span>
+   </a>
+   <p>
+    Tools for learning, planning and creating.
+   </p>
+   <small>
+    ©
+    <span class="year">
+    </span>
+    Wisdom Collections.
+   </small>
+  </footer>
+  <script src="script.js">
+  </script>
+ </body>
+</html>
+
